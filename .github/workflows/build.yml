@@ -1,0 +1,19 @@
+name: Compilar Plugin
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configurar Java 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+      - name: Compilar com Maven
+        run: mvn package
+      - name: Salvar arquivo JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: LimiteCPS-Plugin
+          path: target/LimiteCPS-1.0.jar
