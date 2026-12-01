@@ -1,0 +1,10 @@
+name: LimiteCPS
+version: 1.0
+main: me.seunome.limitecps.Main
+api-version: 1.13
+description: Bloqueia cliques acima do limite com menu GUI (Java e Bedrock)
+commands:
+  limitecps:
+    description: Abre o menu de configuracao do LimiteCPS
+    aliases: [lcps]
+    permission: limitecps.admin
